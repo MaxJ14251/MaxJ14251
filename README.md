@@ -1,5 +1,7 @@
 ## Hi, I'm Max
 
+**Solutions Engineer** · Python, Claude & Gemini · Builder of agentic LLM tools, with a background in technical sales
+
 I build LLM automation pipelines in Python with Claude and Gemini, and I can explain them to the people who use them. Before this I spent three years installing and selling fire alarm and security systems, starting as an installer and moving into sales.
 
 I'm open to **solutions, forward-deployed and technical account** roles. I'm based in Santa Monica, CA, and open to remote work.
